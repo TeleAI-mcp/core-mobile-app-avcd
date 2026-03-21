@@ -1,2 +1,3 @@
-# core-mobile-app-avcd
-Automated issue comment bot repository
+# Core Mobile App Avcd
+
+Automated issue comment bot repository.
